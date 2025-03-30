@@ -1,8 +1,10 @@
+### Creating a packet
 To create a packet, create a class (optionally data) and make it extend Minecraft packet:
 ```kotlin
 data class ServerboundTestPacket() : MinecraftPacket
 ```
 
+### Metadata
 Then, to associate some metadata (id, direction, state) annotate the packet with `@PacketMetadata`:
 ```kotlin
 @PacketMetadata(
@@ -13,6 +15,7 @@ Then, to associate some metadata (id, direction, state) annotate the packet with
 data class ServerboundTestPacket() : MinecraftPacket
 ```
 
+### Codec
 Every packet requires to declare a corresponding codec. Technically, codecs can be defined anywhere however it is recommended to create a companion object for the packet.
 ```kotlin
 ...
@@ -27,6 +30,7 @@ data class ServerboundTestPacket() : MinecraftPacket {
 }
 ```
 
+### Packet data
 Since a packet probably needs to carry data, we need to add a field to the constructor and codec:
 ```kotlin
 ...
