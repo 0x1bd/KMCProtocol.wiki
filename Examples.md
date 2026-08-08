@@ -1,5 +1,3 @@
-# Examples
-
 Runnable versions of the first two live in the `example` module:
 
 ```bash
