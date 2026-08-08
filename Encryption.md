@@ -1,5 +1,3 @@
-# Encryption
-
 Minecraft encrypts the whole stream with AES/CFB8 and a 16-byte shared secret, using the secret as
 both key and IV. It is negotiated during Login, and only on servers with online mode enabled.
 
