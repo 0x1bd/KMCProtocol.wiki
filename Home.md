@@ -22,6 +22,7 @@ val response = client.receive()
 - **[Compression](Compression)**: thresholds, enabling and disabling
 - **[Encryption](Encryption)**: the login handshake and AES/CFB8 setup
 - **[Extensions](Extensions)**: chunk sections, plugin messages, chat session keys
+- **[Middlewares](Middlewares)**: middleware management
 - **[Examples](Examples)**: status ping, a play-state server, a packet proxy
 
 ## How it fits together
