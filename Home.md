@@ -23,7 +23,6 @@ val response = client.receive()
 - **[Data Flow](Data-Flow)**: protocol states, the connection lifecycle, automatic flow control
 - **[Compression](Compression)**: thresholds, enabling and disabling
 - **[Encryption](Encryption)**: the login handshake and AES/CFB8 setup
-- **[Limits](Limits)**: what bounds a hostile peer, and how to tune it
 - **[Extensions](Extensions)**: chunk sections, plugin messages, chat session keys
 - **[Examples](Examples)**: status ping, a play-state server, a packet proxy
 
