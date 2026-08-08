@@ -1,5 +1,3 @@
-# Middlewares
-
 `ProtocolMiddleware` intercepts raw packets between KMCP's packet codec and the connection transport. A `RawProtocolPacket` contains the packet ID and payload. Framing, compression and encryption stay handled by KMCP.
 
 ## Setup
