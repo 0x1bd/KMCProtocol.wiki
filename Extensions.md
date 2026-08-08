@@ -1,5 +1,3 @@
-# Extensions
-
 ```kotlin
 dependencies {
     implementation("org.kvxd:kmcprotocol-extensions:0.1.0")
