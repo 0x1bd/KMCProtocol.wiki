@@ -1,5 +1,3 @@
-# KMCProtocol
-
 A Kotlin library for the Minecraft Java protocol. Packet classes are generated at build time from
 PrismarineJS `minecraft-data`, so any version it ships can be spoken from one JVM.
 
