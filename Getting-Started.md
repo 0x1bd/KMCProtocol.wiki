@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Add the plugin and the runtime
 
 ```kotlin
