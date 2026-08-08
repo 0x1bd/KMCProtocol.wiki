@@ -1,5 +1,3 @@
-# Compression
-
 Compression is negotiated during Login. The server sends a packet carrying a threshold. From the
 next frame on, both sides use the compressed frame format.
 
