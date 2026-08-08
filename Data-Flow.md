@@ -1,5 +1,3 @@
-# Data Flow
-
 ## Protocol states
 
 A connection moves through states, and the packet ID space is different in each one. The same byte
