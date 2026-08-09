@@ -23,6 +23,7 @@ val response = client.receive()
 - **[Encryption](Encryption)**: the login handshake and AES/CFB8 setup
 - **[Extensions](Extensions)**: chunk sections, plugin messages, chat session keys
 - **[Middlewares](Middlewares)**: middleware management
+- **[Data](Data)**: minecraft version data generation
 - **[Examples](Examples)**: status ping, a play-state server, a packet proxy
 
 ## How it fits together
